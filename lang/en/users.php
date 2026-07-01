@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'title' => 'User Management',
+    'add' => 'New User',
+    'edit' => 'Edit User',
+    'name' => 'Full Name',
+    'full_name' => 'Full Name',
+    'email' => 'Email Address',
+    'password' => 'Password',
+    'role' => 'Role',
+    'school' => 'School',
+    'status' => 'Account Status',
+    'phone' => 'Phone',
+    'choose_role' => 'Choose a role',
+    'leave_blank' => 'leave blank to keep current',
+    'language' => 'Preferred Language',
+    'user_single' => 'User',
+    'user' => 'User',
+    'saved_success' => 'User saved successfully.',
+    'deleted_success' => 'User deleted.',
+    'cannot_delete_self' => 'You cannot delete your own account.',
+    'roles' => [
+        'superadmin' => 'Super Administrator',
+        'directeur' => 'Owner / Administrator',
+        'enseignant' => 'Sales Agent',
+        'comptable' => 'Accountant',
+        'secretaire' => 'Administrative Assistant',
+    ],
+];

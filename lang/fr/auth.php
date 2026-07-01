@@ -1,0 +1,37 @@
+<?php
+
+return [
+    'login_title' => 'Connexion à votre espace',
+    'login_description' => 'Entrez vos identifiants pour accéder à votre espace scolaire',
+    'email_address' => 'Adresse Email',
+    'password' => 'Mot de passe',
+    'forgot_password' => 'Mot de passe oublié ?',
+    'remember_me' => 'Se souvenir de moi',
+    'login_button' => 'Se connecter',
+    'no_account' => "Vous n'avez pas de compte ?",
+    'create_account' => 'Créer un compte',
+    'register_title' => 'Inscrire votre établissement',
+    'register_description' => 'Créez un compte pour votre établissement scolaire',
+    'full_name' => 'Nom complet',
+    'school_name' => "Nom de l'établissement",
+    'school_name_placeholder' => 'Ex: Lycée Wima',
+    'confirm_password' => 'Confirmer le mot de passe',
+    'register_button' => 'Créer mon compte',
+    'already_registered' => 'Vous avez déjà un compte ?',
+    'forgot_password_title' => 'Mot de passe oublié',
+    'forgot_password_description' => "Indiquez votre adresse e-mail et nous vous enverrons un lien de réinitialisation.",
+    'send_reset_link' => 'Envoyer le lien de réinitialisation',
+    'reset_password_title' => 'Réinitialiser le mot de passe',
+    'reset_password_button' => 'Réinitialiser le mot de passe',
+    'verify_email_title' => "Vérification de l'e-mail",
+    'verify_email_description' => "Merci de vous être inscrit ! Veuillez vérifier votre e-mail en cliquant sur le lien envoyé.",
+    'verify_email_sent' => "Un nouveau lien de vérification a été envoyé.",
+    'resend_verification' => "Renvoyer l'e-mail de vérification",
+    'confirm_password_title' => 'Zone sécurisée',
+    'confirm_password_description' => 'Veuillez confirmer votre mot de passe avant de continuer.',
+
+    // Erreurs
+    'unauthorized' => 'Accès non autorisé.',
+    'no_school' => "Aucun établissement associé à ce compte.",
+    'account_disabled' => 'Votre compte a été désactivé. Contactez votre administrateur.',
+];

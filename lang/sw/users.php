@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'title' => 'Usimamizi wa Watumiaji',
+    'add' => 'Mtumiaji Mpya',
+    'edit' => 'Hariri Mtumiaji',
+    'name' => 'Jina Kamili',
+    'full_name' => 'Jina Kamili',
+    'email' => 'Barua Pepe',
+    'password' => 'Nenosiri',
+    'role' => 'Jukumu',
+    'school' => 'Shule',
+    'status' => 'Hali ya Akaunti',
+    'phone' => 'Simu',
+    'choose_role' => 'Chagua jukumu',
+    'leave_blank' => 'acha wazi ili kubaki bila mabadiliko',
+    'language' => 'Lugha Inayopendelewa',
+    'user_single' => 'Mtumiaji',
+    'user' => 'Mtumiaji',
+    'saved_success' => 'Mtumiaji amehifadhiwa.',
+    'deleted_success' => 'Mtumiaji amefutwa.',
+    'cannot_delete_self' => 'Huwezi kufuta akaunti yako mwenyewe.',
+    'roles' => [
+        'superadmin' => 'Msimamizi Mkuu',
+        'directeur' => 'Mmiliki / Msimamizi',
+        'enseignant' => 'Wakala wa Mauzo',
+        'comptable' => 'Mhasibu',
+        'secretaire' => 'Msaidizi wa Utawala',
+    ],
+];

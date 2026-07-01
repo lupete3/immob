@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'title' => 'Gestion des Utilisateurs',
+    'add' => 'Nouvel utilisateur',
+    'edit' => 'Modifier l\'utilisateur',
+    'name' => 'Nom complet',
+    'full_name' => 'Nom complet',
+    'email' => 'Adresse email',
+    'password' => 'Mot de passe',
+    'role' => 'Rôle',
+    'school' => 'École',
+    'status' => 'Statut du compte',
+    'phone' => 'Téléphone',
+    'choose_role' => 'Choisir un rôle',
+    'leave_blank' => 'laisser vide pour ne pas changer',
+    'language' => 'Langue préférée',
+    'user_single' => 'Utilisateur',
+    'user' => 'Utilisateur',
+    'saved_success' => 'Utilisateur enregistré avec succès.',
+    'deleted_success' => 'Utilisateur supprimé.',
+    'cannot_delete_self' => 'Vous ne pouvez pas supprimer votre propre compte.',
+    'roles' => [
+        'superadmin' => 'Super Administrateur',
+        'directeur' => 'Propriétaire / Administrateur',
+        'enseignant' => 'Agent commercial',
+        'comptable' => 'Comptable',
+        'secretaire' => 'Assistant administratif',
+    ],
+];
