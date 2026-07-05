@@ -28,34 +28,34 @@
             --theme-footer-bg: {{ $homepageSettings['footer_bg_color'] ?? '#0f172a' }};
             --theme-footer-text: {{ $homepageSettings['footer_text_color'] ?? '#cbd5e1' }};
         }
-        
+
         .theme-primary-bg { background-color: var(--theme-primary) !important; }
         .theme-primary-text { color: var(--theme-primary) !important; }
         .theme-primary-border { border-color: var(--theme-primary) !important; }
-        
+
         .theme-secondary-bg { background-color: var(--theme-secondary) !important; }
         .theme-secondary-text { color: var(--theme-secondary) !important; }
-        
+
         header.theme-header {
             background-color: var(--theme-header-bg) !important;
             color: var(--theme-header-text) !important;
             border-bottom-color: rgba(0, 0, 0, 0.08) !important;
         }
-        header.theme-header a:not(.theme-primary-bg), 
-        header.theme-header nav a, 
+        header.theme-header a:not(.theme-primary-bg),
+        header.theme-header nav a,
         header.theme-header span:not(.theme-primary-bg) {
             color: var(--theme-header-text) !important;
         }
         header.theme-header a:hover {
             opacity: 0.8;
         }
-        
+
         footer.theme-footer {
             background-color: var(--theme-footer-bg) !important;
             color: var(--theme-footer-text) !important;
         }
-        footer.theme-footer h3, 
-        footer.theme-footer span:not(.theme-primary-bg), 
+        footer.theme-footer h3,
+        footer.theme-footer span:not(.theme-primary-bg),
         footer.theme-footer p {
             color: var(--theme-footer-text) !important;
         }
@@ -97,15 +97,15 @@
                 <div class="flex items-center gap-3">
                     @auth
                         <a href="{{ route('dashboard') }}" class="inline-flex items-center justify-center rounded-lg bg-slate-950 px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-slate-800">
-                            Espace gestion
+                            Admin
                         </a>
                     @else
                         <a href="{{ route('login') }}" class="hidden sm:inline-flex text-sm font-bold text-slate-700 hover:text-slate-950">
                             Connexion
                         </a>
-                        <a href="{{ route('register') }}" class="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:opacity-90 theme-primary-bg">
+                        {{-- <a href="{{ route('register') }}" class="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:opacity-90 theme-primary-bg">
                             Creer une agence
-                        </a>
+                        </a> --}}
                     @endauth
                 </div>
             </div>
@@ -118,10 +118,10 @@
                     <a href="{{ route('home') }}#garanties" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">{{ $homepageSettings['header_nav_features'] ?? 'Garanties' }}</a>
                     <a href="{{ route('home') }}#contact" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">{{ $homepageSettings['header_nav_contact'] ?? 'Contact' }}</a>
                     @auth
-                        <a href="{{ route('dashboard') }}" class="rounded-lg bg-slate-950 px-3 py-2.5 text-center text-white hover:bg-slate-800">Espace gestion</a>
+                        <a href="{{ route('dashboard') }}" class="rounded-lg bg-slate-950 px-3 py-2.5 text-center text-white hover:bg-slate-800">Admin</a>
                     @else
                         <a href="{{ route('login') }}" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">Connexion</a>
-                        <a href="{{ route('register') }}" class="rounded-lg px-3 py-2.5 text-center text-white hover:opacity-90 theme-primary-bg">Creer une agence</a>
+                        {{-- <a href="{{ route('register') }}" class="rounded-lg px-3 py-2.5 text-center text-white hover:opacity-90 theme-primary-bg">Creer une agence</a> --}}
                     @endauth
                 </div>
             </nav>

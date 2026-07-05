@@ -176,7 +176,7 @@
                     </div>
                 </div>
             </div>
-            <div class="text-slate-950 mt-12">
+            <div class="text-slate-950 mt-4">
                 @livewire('showcase.contact-form')
             </div>
         </div>
