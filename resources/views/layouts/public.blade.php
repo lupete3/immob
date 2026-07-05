@@ -96,7 +96,7 @@
 
                 <div class="flex items-center gap-3">
                     @auth
-                        <a href="{{ route('dashboard') }}" class="inline-flex items-center justify-center rounded-lg bg-slate-950 px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-slate-800">
+                        <a href="{{ route('dashboard') }}" class="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-slate-800 theme-primary-bg">
                             Admin
                         </a>
                     @else
@@ -118,7 +118,7 @@
                     <a href="{{ route('home') }}#garanties" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">{{ $homepageSettings['header_nav_features'] ?? 'Garanties' }}</a>
                     <a href="{{ route('home') }}#contact" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">{{ $homepageSettings['header_nav_contact'] ?? 'Contact' }}</a>
                     @auth
-                        <a href="{{ route('dashboard') }}" class="rounded-lg bg-slate-950 px-3 py-2.5 text-center text-white hover:bg-slate-800">Admin</a>
+                        <a href="{{ route('dashboard') }}" class="rounded-lg px-3 py-2.5 text-center text-white hover:bg-slate-800 theme-primary-bg">Admin</a>
                     @else
                         <a href="{{ route('login') }}" class="rounded-lg px-3 py-2.5 hover:bg-slate-100">Connexion</a>
                         {{-- <a href="{{ route('register') }}" class="rounded-lg px-3 py-2.5 text-center text-white hover:opacity-90 theme-primary-bg">Creer une agence</a> --}}
