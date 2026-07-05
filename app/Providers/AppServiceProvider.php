@@ -26,6 +26,17 @@ class AppServiceProvider extends ServiceProvider
     {
         Paginator::useBootstrapFive();
         $this->configureDefaults();
+
+        \Illuminate\Support\Facades\View::composer(
+            ['layouts.public', 'welcome', 'showcase.*', 'subscription.*'],
+            function ($view) {
+                try {
+                    $view->with('homepageSettings', \App\Models\Setting::getHomepageSettings());
+                } catch (\Exception $e) {
+                    $view->with('homepageSettings', []);
+                }
+            }
+        );
     }
 
     /**

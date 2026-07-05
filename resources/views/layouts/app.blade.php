@@ -364,6 +364,20 @@
             font-size: .75rem;
         }
 
+        /* Sidebar overlay (mobile) */
+        #sidebar-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .45);
+            z-index: 1025;
+            backdrop-filter: blur(2px);
+        }
+
+        #sidebar-overlay.show {
+            display: block;
+        }
+
         /* Responsive */
         @media(max-width:991.98px) {
             #sidebar {
@@ -392,6 +406,9 @@
 </head>
 
 <body>
+
+    <!-- ═══ SIDEBAR OVERLAY (mobile) ═══ -->
+    <div id="sidebar-overlay"></div>
 
     <!-- ═══ SIDEBAR ═══ -->
     <nav id="sidebar">
@@ -458,6 +475,11 @@
                             <i class="bi bi-buildings"></i>{{ __('agencies.title') }}
                         </a>
                     </div>
+                    <div class="sidebar-item">
+                        <a href="{{ route('admin.homepage-settings') }}" @class(['active' => request()->routeIs('admin.homepage-settings')])>
+                            <i class="bi bi-palette"></i>Personnalisation
+                        </a>
+                    </div>
                 @endif
             @endisset
         </div>
@@ -470,6 +492,9 @@
     <!-- ═══ TOPBAR ═══ -->
     <header id="topbar">
         {{-- Bouton burger (mobile) --}}
+        <button id="sidebar-toggle" class="btn btn-sm d-lg-none p-1 me-2" type="button" aria-label="Menu">
+            <i class="bi bi-list fs-4"></i>
+        </button>
 
         <div class="d-flex align-items-center justify-content-end gap-3 ms-auto">
             <div class="d-flex gap-1 me-2 divider-end pe-3 border-end">
@@ -570,11 +595,51 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
     <script>
+        // Auto-dismiss alerts
         setTimeout(() => {
             document.querySelectorAll('.alert-dismissible').forEach(el => {
                 bootstrap.Alert.getOrCreateInstance(el)?.close();
             });
         }, 4500);
+
+        // Mobile sidebar toggle
+        (function () {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            const toggle  = document.getElementById('sidebar-toggle');
+
+            function openSidebar() {
+                sidebar.classList.add('shown');
+                overlay.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeSidebar() {
+                sidebar.classList.remove('shown');
+                overlay.classList.remove('show');
+                document.body.style.overflow = '';
+            }
+
+            if (toggle) {
+                toggle.addEventListener('click', function () {
+                    sidebar.classList.contains('shown') ? closeSidebar() : openSidebar();
+                });
+            }
+
+            if (overlay) {
+                overlay.addEventListener('click', closeSidebar);
+            }
+
+            // Close sidebar on link click (mobile)
+            sidebar.querySelectorAll('.sidebar-item a').forEach(function (link) {
+                link.addEventListener('click', closeSidebar);
+            });
+
+            // Close sidebar on resize past breakpoint
+            window.addEventListener('resize', function () {
+                if (window.innerWidth >= 992) closeSidebar();
+            });
+        })();
     </script>
     @stack('scripts')
     @livewireScripts

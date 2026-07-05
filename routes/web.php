@@ -76,6 +76,7 @@ Route::middleware(['auth', 'verified', 'tenant'])->group(function () {
 Route::middleware(['auth', 'role:superadmin', 'tenant'])->prefix('master')->name('admin.')->group(function () {
     Route::get('/tableau-de-bord', \App\Livewire\Admin\Dashboard::class)->name('dashboard');
     Route::get('/agences', \App\Livewire\Admin\Agencies::class)->name('agencies');
+    Route::get('/personnalisation', \App\Livewire\Admin\HomepageSettings::class)->name('homepage-settings');
 });
 
 require __DIR__ . '/settings.php';
